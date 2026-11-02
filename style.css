@@ -337,3 +337,8 @@ body.no-scroll { overflow: hidden; }
   .join-steps li { grid-template-columns: 34px 1fr; }
   .join-steps .btn { grid-column: 1 / -1; }
 }
+/* Aviso "teste aberto em breve" (no lugar dos passos do teste fechado) */
+.join-test.soon { text-align: center; }
+.join-test.soon .join-title { color: #ffd54a; margin-bottom: 6px; }
+.join-test.soon .join-note { margin-top: 0; font-size: 15px; }
+.join-test.soon .pt { display: block; margin-top: 2px; }
