@@ -1,6 +1,9 @@
 # LedBox — site público
 
 Páginas públicas do jogo LedBox (GitHub Pages): página inicial com o selo do Google Play, política de privacidade, suporte e exclusão de dados.
+
+Endereço: **https://ledboxgame.com.br/** (domínio no Registro.br, desde 02/11/2026; o arquivo `CNAME` liga o domínio ao GitHub Pages — não apagar). O endereço antigo `dragonrange.github.io/ledbox-site/` redireciona para ele. O Google não aceita github.io como página inicial do OAuth. O DNS fica no Registro.br (modo avançado): 4 A + 4 AAAA do GitHub Pages, `www` CNAME `dragonrange.github.io` e o TXT de verificação do Google. Não apagar os arquivos `google*.html`.
+
 O código do jogo fica em outro repositório (privado).
 
 - `privacy.html` — política de privacidade (inglês e português). Link usado no Play Console.
