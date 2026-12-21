@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>LedBox — Neon arcade survival for Android</title>
-  <meta name="description" content="You are the last antivirus of an infected network. Dodge corrupted packets, dash through danger and take down giant viruses like OHMEGA, the root virus. Free on Google Play.">
+  <meta name="description" content="You are the last antivirus of an infected network. Dodge corrupted packets, dash through danger and take down giant viruses like OHMEGA, FORKBOMB and BOTNET. Free on Google Play.">
   <meta name="theme-color" content="#06141c">
   <meta property="og:type" content="website">
   <meta property="og:title" content="LedBox — Neon arcade survival">
@@ -15,7 +15,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@400;600;700&family=Raleway+Dots&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=9">
+  <link rel="stylesheet" href="style.css?v=10">
 </head>
 <body class="landing">
   <div class="scanlines" aria-hidden="true"></div>
@@ -70,6 +70,8 @@
             <figure class="slide"><img src="img/gameplay.jpg" alt="A neon box dodging glowing meteors" width="1596" height="896"><figcaption>Dodge the corrupted packets</figcaption></figure>
             <figure class="slide"><img src="img/boss-intro.jpg" alt="OHMEGA, the root virus, entrance" width="1596" height="896" loading="lazy"><figcaption>OHMEGA, the root virus</figcaption></figure>
             <figure class="slide"><img src="img/boss-fight.jpg" alt="Fighting OHMEGA" width="1596" height="896" loading="lazy"><figcaption>Send its purple patches back</figcaption></figure>
+            <figure class="slide"><img src="img/forkbomb-bombs.jpg" alt="FORKBOMB dropping a chain of logic bombs" width="1596" height="896" loading="lazy"><figcaption>FORKBOMB, the logic bomb factory</figcaption></figure>
+            <figure class="slide"><img src="img/botnet-ring.jpg" alt="BOTNET's robot swarm closing a ring around the player" width="1596" height="896" loading="lazy"><figcaption>BOTNET, the zombie swarm</figcaption></figure>
             <figure class="slide"><img src="img/shop.jpg" alt="Shop with skins, colors and trails" width="1596" height="896" loading="lazy"><figcaption>Unlock skins, colors and trails</figcaption></figure>
             <figure class="slide"><img src="img/menu.jpg" alt="LedBox main menu in LED letters" width="1596" height="896" loading="lazy"><figcaption>Seasonal events and an online leaderboard</figcaption></figure>
           </div>
@@ -106,7 +108,7 @@
       </div>
     </section>
 
-    <!-- Chefes: o OHMEGA é o primeiro; os próximos aparecem trancados ("coming soon") -->
+    <!-- Chefes: OHMEGA (90 s), FORKBOMB (180 s) e BOTNET (270 s); o do meio com a imagem do outro lado -->
     <section id="bosses" class="wrap wide">
       <div class="heading"><div class="led-sign" data-text="BOSSES" data-color="#ff5468" data-dot="9"></div></div>
       <p class="section-lead">The infection keeps mutating. Survive long enough and a boss shows up, each one with its own
@@ -121,17 +123,25 @@
         </div>
         <div class="shot"><img src="img/boss-fight.jpg" alt="Fighting OHMEGA, the root virus" width="1596" height="896" loading="lazy"></div>
       </div>
-      <div class="locked-bosses">
-        <article class="panel locked">
-          <p class="eyebrow">Boss 02</p>
-          <div class="led-sign" data-text="???" data-color="#5d7a83" data-dot="8"></div>
-          <p>A new mutation is spreading through the network. Coming in a future update.</p>
-        </article>
-        <article class="panel locked">
-          <p class="eyebrow">Boss 03</p>
-          <div class="led-sign" data-text="???" data-color="#5d7a83" data-dot="8"></div>
-          <p>Something bigger is still hiding in the network. Coming in a future update.</p>
-        </article>
+      <div class="panel boss flip">
+        <div class="boss-text">
+          <p class="eyebrow c-red">Boss 02</p>
+          <div class="led-sign" data-text="FORKBOMB" data-color="#ff5468" data-dot="11"></div>
+          <p class="boss-sub">The logic bomb factory</p>
+          <p>Shows up after 3 minutes. It teleports around the arena and drops logic bombs that burst into bullets. When it
+            gets angry, it turns into a bomb itself. Its <b class="c-purple">purple patches</b> can still be sent back.</p>
+        </div>
+        <div class="shot"><img src="img/forkbomb-fight.jpg" alt="Fighting FORKBOMB, the logic bomb factory" width="1596" height="896" loading="lazy"></div>
+      </div>
+      <div class="panel boss">
+        <div class="boss-text">
+          <p class="eyebrow c-red">Boss 03</p>
+          <div class="led-sign" data-text="BOTNET" data-color="#ff5468" data-dot="11"></div>
+          <p class="boss-sub">The zombie swarm</p>
+          <p>Shows up after 4 and a half minutes: an infected chip leading a swarm of tiny LED robots. A dim robot is
+            harmless, a lit one is deadly. Watch them light up, find the gap and dash through.</p>
+        </div>
+        <div class="shot"><img src="img/botnet-fight.jpg" alt="Fighting BOTNET, the zombie swarm" width="1596" height="896" loading="lazy"></div>
       </div>
     </section>
 

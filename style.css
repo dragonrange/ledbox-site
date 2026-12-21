@@ -213,6 +213,9 @@ html, body { overflow-x: clip; }
 .boss-sub { margin: 4px 0 14px; letter-spacing: .32em; text-transform: uppercase; color: var(--red); font-size: 13px; font-weight: 700; }
 .boss .shot { border-radius: 14px; overflow: hidden; border: 1.5px solid rgba(255, 84, 104, .35); }
 .boss .shot img { display: block; width: 100%; height: auto; }
+.boss + .boss { margin-top: 16px; }
+.boss.flip { grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); }
+.boss.flip .shot { order: -1; }
 
 .cta { text-align: center; padding-top: 16px; padding-bottom: 64px; }
 .cta .heading { margin-bottom: 14px; }
@@ -226,7 +229,8 @@ html, body { overflow-x: clip; }
 
 @media (max-width: 900px) {
   .features { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .boss { grid-template-columns: 1fr; }
+  .boss, .boss.flip { grid-template-columns: 1fr; }
+  .boss.flip .shot { order: 0; }
 }
 @media (max-width: 600px) {
   .topbar nav { justify-content: center; gap: 16px; font-size: 14px; }
