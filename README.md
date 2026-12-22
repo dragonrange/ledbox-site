@@ -22,4 +22,4 @@ E-mail de contato: ledboxsupport@gmail.com (em `privacy.html`, `delete.html` e `
 - Seção **Bosses** (21/12/2026): OHMEGA (Boss 01, 90 s), FORKBOMB (Boss 02, 180 s) e BOTNET (Boss 03, 270 s), um painel cada (o do meio com a imagem do outro lado, classe `flip`); capturas tiradas no Editor pelo teste de chefe (LedBox > Chefes), 1596x896 em `img/forkbomb-*.jpg` e `img/botnet-*.jpg`, também no carrossel. Antes, os chefes 2 e 3 apareciam trancados ("???").
 - Títulos em letreiro de LED (`led.js`): as mesmas letras 5x7 do `LedSign` do jogo, desenhadas em SVG (sem filtro de desfoque, que quebrava no Brave) e acendendo em onda.
 - Ao mudar `style.css`/`*.js`, subir o `?v=` nos links (o GitHub Pages guarda arquivos em cache por ~10 min).
-- Enquanto o jogo está em teste fechado, a página da loja dá "Not Found" para o público (publicado assim mesmo, decisão do Felipe em 25/10).
+- Jogo lançado no Google Play em 22/12/2026: o selo voltou no topo e na chamada final, no lugar do aviso "Coming soon".
